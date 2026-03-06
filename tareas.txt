@@ -1,0 +1,10 @@
+=== LISTA DE TAREAS DEL EQUIPO ===
+PENDIENTES:
+=== TAREAS PERSONA A ===
+(Persona A: añadir aqui su tarea)
+=== TAREAS PERSONA B ===
+(Persona B: añadir aqui su tarea)
+=== TAREAS PERSONA C ==
+(Persona C: añadir aquí su tarea)
+COMPLETADAS:
+Ejercicio 2 - Git Grupo 3
